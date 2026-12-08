@@ -1,61 +1,40 @@
 {
-  "generatedAt": "2026-12-07T00:31:53.325Z",
+  "generatedAt": "2026-12-08T18:40:57.078Z",
   "collector": {
-    "startedAt": "2026-12-07T00:11:52.432Z",
+    "startedAt": "2026-12-08T18:20:56.151Z",
     "durationMinutes": 20,
     "lineupVessels": 143,
     "trackedVessels": 349,
-    "messagesReceived": 45751,
-    "matchedMessages": 17,
-    "staticIdentityMessages": 45017,
+    "messagesReceived": 39122,
+    "matchedMessages": 42,
+    "staticIdentityMessages": 38752,
     "identitiesLearned": 0,
-    "identifiedVessels": 320,
+    "identifiedVessels": 321,
     "diagnostics": {
       "strategy": "Argentina regional + known MMSI + global static discovery",
-      "connectionErrors": 308,
+      "connectionErrors": 218,
       "serverResponses": [],
       "streams": {
         "argentina-regional": {
           "connections": 1,
-          "frames": 906,
-          "validMessages": 906,
+          "frames": 371,
+          "validMessages": 371,
           "parseErrors": 0,
           "inactiveReconnects": 0,
           "closes": []
         },
         "global-static-discovery": {
           "connections": 1,
-          "frames": 44825,
-          "validMessages": 44825,
+          "frames": 38716,
+          "validMessages": 38716,
           "parseErrors": 0,
           "inactiveReconnects": 0,
           "closes": []
         },
         "known-mmsi-1": {
-          "connections": 4,
-          "frames": 5,
-          "validMessages": 5,
-          "parseErrors": 0,
-          "inactiveReconnects": 3,
-          "closes": [
-            {
-              "code": 1006,
-              "reason": "No reason"
-            },
-            {
-              "code": 1006,
-              "reason": "No reason"
-            },
-            {
-              "code": 1006,
-              "reason": "No reason"
-            }
-          ]
-        },
-        "known-mmsi-2": {
           "connections": 2,
-          "frames": 9,
-          "validMessages": 9,
+          "frames": 4,
+          "validMessages": 4,
           "parseErrors": 0,
           "inactiveReconnects": 2,
           "closes": [
@@ -69,21 +48,26 @@
             }
           ]
         },
-        "known-mmsi-3": {
-          "connections": 3,
-          "frames": 6,
-          "validMessages": 6,
+        "known-mmsi-2": {
+          "connections": 2,
+          "frames": 28,
+          "validMessages": 28,
           "parseErrors": 0,
-          "inactiveReconnects": 3,
+          "inactiveReconnects": 1,
           "closes": [
             {
               "code": 1006,
               "reason": "No reason"
-            },
-            {
-              "code": 1006,
-              "reason": "No reason"
-            },
+            }
+          ]
+        },
+        "known-mmsi-3": {
+          "connections": 1,
+          "frames": 3,
+          "validMessages": 3,
+          "parseErrors": 0,
+          "inactiveReconnects": 1,
+          "closes": [
             {
               "code": 1006,
               "reason": "No reason"
@@ -97,7 +81,7 @@
   "vessels": [
     {
       "vesselName": "AAPUS 11",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "AAPUS 11",
       "mmsi": "352004122",
       "latitude": -34.3328,
@@ -111,7 +95,7 @@
     },
     {
       "vesselName": "ABDULLAH M",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ABDULLAH M",
       "mmsi": "341115002",
       "latitude": -33.07617,
@@ -131,16 +115,16 @@
     },
     {
       "vesselName": "ACACIA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ACACIA",
       "mmsi": "701001180",
-      "latitude": -34.4285,
-      "longitude": -58.55449,
+      "latitude": -34.42852,
+      "longitude": -58.5545,
       "speed": 0,
-      "heading": 179.6,
-      "course": 179.6,
-      "reportedAt": "2026-12-06 15:41:05.465141026 +0000 UTC",
-      "receivedAt": "2026-12-06T15:45:36.066Z",
+      "heading": 20,
+      "course": 20,
+      "reportedAt": "2026-12-08 18:33:39.438507543 +0000 UTC",
+      "receivedAt": "2026-12-08T18:33:42.463Z",
       "source": "AISStream",
       "imo": null,
       "callsign": "LW4536",
@@ -171,7 +155,7 @@
     },
     {
       "vesselName": "ADVENTURER",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ADVENTURE",
       "mmsi": "244850402",
       "imo": null,
@@ -211,7 +195,7 @@
     },
     {
       "vesselName": "AFRICAN JUNIPER",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "AGERI",
@@ -269,7 +253,7 @@
     },
     {
       "vesselName": "AK KARAM",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "AK KARAM",
       "mmsi": "314800000",
       "imo": "9276731",
@@ -289,7 +273,7 @@
     },
     {
       "vesselName": "ALI M",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ALI M",
       "mmsi": "341976001",
       "latitude": -32.65767,
@@ -321,7 +305,7 @@
     },
     {
       "vesselName": "ALPHA PROGRESS",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ALPHA PROGRESS",
       "mmsi": "241208000",
       "latitude": -34.41327,
@@ -341,7 +325,7 @@
     },
     {
       "vesselName": "ALPHA SPIRIT",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ALPHA SPIRIT",
       "mmsi": "538011423",
       "latitude": -32.80027,
@@ -421,7 +405,7 @@
     },
     {
       "vesselName": "ANDREAS K",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ANDREA S",
       "mmsi": "258296500",
       "imo": null,
@@ -475,7 +459,7 @@
     },
     {
       "vesselName": "AP DUBROVNIK",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "AP DUBROVNIK",
       "mmsi": "256622000",
       "latitude": -34.49868,
@@ -509,7 +493,7 @@
     },
     {
       "vesselName": "APOGEE ENDEAVOUR",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "APOGEE ENDEAVOUR",
       "mmsi": "372612000",
       "imo": "9553141",
@@ -574,9 +558,9 @@
       "mmsi": "538009120",
       "imo": "9789893",
       "callsign": "V7A4345",
-      "aisDestination": "ARSLO",
+      "aisDestination": "GB BEL",
       "shipType": 70,
-      "identityReportedAt": "2026-11-09 16:24:06.211321974 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:36:06.078636624 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": -33.2529,
       "longitude": -60.28118,
@@ -596,7 +580,7 @@
       "callsign": "PFBZ",
       "aisDestination": "IJM/ASD",
       "shipType": 52,
-      "identityReportedAt": "2026-12-07 00:17:55.807505393 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:29:53.684075505 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 52.45906,
       "longitude": 4.58239,
@@ -669,11 +653,11 @@
     },
     {
       "vesselName": "ASP LILY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "ASPASIA B",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ASPASIA",
       "mmsi": "205399290",
       "imo": null,
@@ -720,7 +704,7 @@
       "callsign": "ELOU4",
       "aisDestination": "FLISVOS",
       "shipType": 37,
-      "identityReportedAt": "2026-12-06 15:51:57.353173853 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:30:55.507970428 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 37.93074,
       "longitude": 23.68097,
@@ -773,14 +757,14 @@
     },
     {
       "vesselName": "ATALANDI",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ATALANTI",
       "mmsi": "241806000",
       "imo": "8661616",
       "callsign": "SVDM5",
       "aisDestination": "DERSK",
       "shipType": 90,
-      "identityReportedAt": "2026-12-06 15:46:59.566544352 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:32:54.42640364 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 54.15324,
       "longitude": 12.09866,
@@ -805,7 +789,7 @@
     },
     {
       "vesselName": "ATHINA ZAFIRAKIS",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ATHINA ZAFIRAKIS",
       "mmsi": "311001042",
       "imo": "9801201",
@@ -832,7 +816,7 @@
       "callsign": "2APM3",
       "aisDestination": null,
       "shipType": 36,
-      "identityReportedAt": "2026-12-07 00:24:06.875403251 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:30:04.966444498 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 50.79772,
       "longitude": -1.1187,
@@ -865,7 +849,7 @@
     },
     {
       "vesselName": "BANGLAR AGRAJATRA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BANGLAR AGRAJATRA",
       "mmsi": "405000237",
       "latitude": -33.01484,
@@ -905,7 +889,7 @@
     },
     {
       "vesselName": "BC AMBITION",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BC AMBITION",
       "mmsi": "352001492",
       "imo": "9908358",
@@ -925,7 +909,7 @@
     },
     {
       "vesselName": "BC ARMONIA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BC ARMONIA",
       "mmsi": "352003881",
       "imo": "9706334",
@@ -1006,7 +990,7 @@
       "callsign": "OT4660",
       "aisDestination": "BINNENHAVEN ALMELO",
       "shipType": 79,
-      "identityReportedAt": "2026-12-05 01:07:54.542438663 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:32:28.300170872 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 51.32508,
       "longitude": 3.82349,
@@ -1033,7 +1017,7 @@
     },
     {
       "vesselName": "BERGE JUNGFRAU",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BERGE JUNGFRAU",
       "mmsi": "232059113",
       "latitude": -32.58449,
@@ -1073,7 +1057,7 @@
     },
     {
       "vesselName": "BIRGIT",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BIRGIT",
       "mmsi": "538010957",
       "latitude": -32.71299,
@@ -1100,7 +1084,7 @@
       "callsign": "DAWB",
       "aisDestination": "ROSTOCK",
       "shipType": 0,
-      "identityReportedAt": "2026-12-06 15:43:43.86190983 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:25:48.840405009 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 54.10042,
       "longitude": 12.10184,
@@ -1113,27 +1097,27 @@
     },
     {
       "vesselName": "BOCHEM HOUSTON",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BOCHEM HOUSTON",
       "mmsi": "255915589",
       "imo": "9955428",
       "callsign": "CQ2047",
       "aisDestination": "BR RIO",
-      "shipType": 82,
-      "identityReportedAt": "2026-12-02 02:27:49.088400203 +0000 UTC",
+      "shipType": 80,
+      "identityReportedAt": "2026-12-08 18:39:49.140977285 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": -23.27911,
-      "longitude": -43.37336,
-      "speed": 4.6,
-      "heading": 40,
-      "course": 39.2,
-      "reportedAt": "2026-12-06 00:11:37.81760324 +0000 UTC",
-      "receivedAt": "2026-12-06T00:11:40.696Z",
+      "latitude": -22.81146,
+      "longitude": -43.14083,
+      "speed": 3.4,
+      "heading": 91,
+      "course": 107.5,
+      "reportedAt": "2026-12-08 18:30:22.753291668 +0000 UTC",
+      "receivedAt": "2026-12-08T18:39:52.074Z",
       "source": "AISStream"
     },
     {
       "vesselName": "BOCHEM WALVIS BAY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BOCHEM WALVIS BAY",
       "mmsi": "477348100",
       "imo": "9725859",
@@ -1153,7 +1137,7 @@
     },
     {
       "vesselName": "BOLD VOYAGER",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BOLD VOYAGER",
       "mmsi": "354396000",
       "latitude": -34.45392,
@@ -1173,7 +1157,7 @@
     },
     {
       "vesselName": "BORDEAUX",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BORDEAUX",
       "mmsi": "636024188",
       "latitude": -34.31209,
@@ -1193,7 +1177,7 @@
     },
     {
       "vesselName": "BOW CHAIN",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BOW CHAIN",
       "mmsi": "538011822",
       "imo": "9214317",
@@ -1224,7 +1208,7 @@
       "callsign": "9V7743",
       "aisDestination": "ROTTERDAM",
       "shipType": 83,
-      "identityReportedAt": "2026-12-07 00:24:08.024337163 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:30:11.966456961 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": -32.58418,
       "longitude": -60.78005,
@@ -1291,14 +1275,14 @@
     },
     {
       "vesselName": "BULL",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BULL",
       "mmsi": "245003000",
       "imo": null,
       "callsign": "PC8090",
       "aisDestination": null,
       "shipType": 37,
-      "identityReportedAt": "2026-12-07 00:29:05.923733403 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:35:05.575562108 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 52.31087,
       "longitude": 5.24927,
@@ -1311,7 +1295,7 @@
     },
     {
       "vesselName": "BUNUN STAR",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "BUNUN STAR",
       "mmsi": "636021466",
       "imo": "9912440",
@@ -1351,7 +1335,7 @@
     },
     {
       "vesselName": "CAPETAN COSTAS S",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "CAPETAN COSTAS S",
       "mmsi": "538004396",
       "latitude": -33.12667,
@@ -1378,9 +1362,9 @@
       "source": "AISStream",
       "imo": "9580118",
       "callsign": "C6DL9",
-      "aisDestination": "USSSI",
+      "aisDestination": "GB TYN",
       "shipType": 70,
-      "identityReportedAt": "2026-12-06 15:55:01.158568002 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:40:46.608878775 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -1451,8 +1435,8 @@
       "imo": null,
       "callsign": "DA7184",
       "aisDestination": null,
-      "shipType": 37,
-      "identityReportedAt": "2026-12-06 15:56:39.627358272 +0000 UTC",
+      "shipType": 0,
+      "identityReportedAt": "2026-12-08 18:26:40.164813377 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 52.45551,
       "longitude": 5.82441,
@@ -1465,7 +1449,7 @@
     },
     {
       "vesselName": "CELERINA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "CHARBEL 1",
@@ -1543,7 +1527,7 @@
     },
     {
       "vesselName": "COOPER ISLAND",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "COOPER ISLAND",
       "mmsi": "477131400",
       "imo": "9668910",
@@ -1703,7 +1687,7 @@
     },
     {
       "vesselName": "DEVBULK DERIN",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "DEVBULK KAYA",
@@ -1767,7 +1751,7 @@
     },
     {
       "vesselName": "DISCOVERER",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "DISCOVERER",
       "mmsi": "255917286",
       "latitude": 24.11723,
@@ -1827,7 +1811,7 @@
     },
     {
       "vesselName": "DS MADRID",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "DS MADRID",
       "mmsi": "538011965",
       "imo": "9647887",
@@ -1867,7 +1851,7 @@
     },
     {
       "vesselName": "DSI ANDROMEDA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "DSI ANDROMEDA",
       "mmsi": "538006798",
       "latitude": -32.6253,
@@ -1891,7 +1875,7 @@
     },
     {
       "vesselName": "EB GRAND",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "ECO CERBERUS",
@@ -1955,15 +1939,15 @@
     },
     {
       "vesselName": "EGRET BULKER",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "EIHWAZ",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "EMMY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "EMMY",
       "mmsi": "636022854",
       "latitude": -33.28648,
@@ -1977,7 +1961,7 @@
     },
     {
       "vesselName": "EPIC HARMONY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "EPIC HARMONY",
       "mmsi": "563138500",
       "latitude": -32.62667,
@@ -2010,9 +1994,9 @@
       "source": "AISStream",
       "imo": "9872963",
       "callsign": "DYEU",
-      "aisDestination": "IERIN",
+      "aisDestination": "IEDUB",
       "shipType": 70,
-      "identityReportedAt": "2026-12-07 00:26:48.724857268 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:26:47.529803989 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -2077,7 +2061,7 @@
     },
     {
       "vesselName": "FALKONERA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "FALKONERA",
       "mmsi": "636017504",
       "latitude": 27.32163,
@@ -2112,7 +2096,7 @@
       "callsign": "5LBD4",
       "aisDestination": "HAMBURG, GERMANY",
       "shipType": 70,
-      "identityReportedAt": "2026-12-07 00:29:57.414259661 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:36:01.271759059 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -2133,7 +2117,7 @@
     },
     {
       "vesselName": "FRANBO BRAVE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "FRANBO BRAVE",
       "mmsi": "538011160",
       "latitude": -32.5973,
@@ -2153,7 +2137,7 @@
     },
     {
       "vesselName": "FREJA BULKER",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "FREJA BULKER",
       "mmsi": "352003799",
       "latitude": -33.11087,
@@ -2197,7 +2181,7 @@
     },
     {
       "vesselName": "GINGA LYNX",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GINGA LYNX",
       "mmsi": "356466000",
       "latitude": -32.6489,
@@ -2229,7 +2213,7 @@
     },
     {
       "vesselName": "GINGA MARITA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GINGA MARITA",
       "mmsi": "563270500",
       "imo": "9558402",
@@ -2249,7 +2233,7 @@
     },
     {
       "vesselName": "GINGA THRESHER",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GINGA THRESHER",
       "mmsi": "538008391",
       "latitude": -32.79976,
@@ -2269,11 +2253,11 @@
     },
     {
       "vesselName": "GIRASOLE RIVER",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "GLBS MAGIC",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GLBS MAGIC",
       "mmsi": "538090679",
       "imo": "9972816",
@@ -2293,7 +2277,7 @@
     },
     {
       "vesselName": "GLOBAL HARMONY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GLOBAL HARMONY",
       "mmsi": "636017696",
       "imo": "9473573",
@@ -2313,7 +2297,7 @@
     },
     {
       "vesselName": "GNG CONCORD 2",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GNG CONCORD2",
       "mmsi": "477271700",
       "latitude": -32.70463,
@@ -2373,7 +2357,7 @@
     },
     {
       "vesselName": "GOLDEN FELLOW",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GOLDEN FELLOW",
       "mmsi": "205355000",
       "latitude": -34.65575,
@@ -2393,7 +2377,7 @@
     },
     {
       "vesselName": "GOLDEN FURIOUS",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GOLDEN FURIOUS",
       "mmsi": "205433000",
       "latitude": -32.82151,
@@ -2440,7 +2424,7 @@
       "callsign": "WDF7183",
       "aisDestination": null,
       "shipType": 40,
-      "identityReportedAt": "2026-12-07 00:26:14.412342196 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:28:55.251274573 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 37.94473,
       "longitude": -122.50824,
@@ -2473,7 +2457,7 @@
     },
     {
       "vesselName": "GREAT TRIUMPH",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "GREEN K-MAX 3",
@@ -2489,7 +2473,7 @@
     },
     {
       "vesselName": "GREEN SAPPHIRE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GREEN SAPPHIRE",
       "mmsi": "351773000",
       "imo": "9682849",
@@ -2509,7 +2493,7 @@
     },
     {
       "vesselName": "GRISEL N",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GRISEL N",
       "mmsi": "701001423",
       "latitude": -34.34438,
@@ -2543,7 +2527,7 @@
     },
     {
       "vesselName": "GW OCEAN",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "GW OCEAN",
       "mmsi": "538008253",
       "latitude": -32.77733,
@@ -2603,7 +2587,7 @@
     },
     {
       "vesselName": "HANZE GENDT",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "HANZE GENDT",
       "mmsi": "246866000",
       "imo": "9605176",
@@ -2663,7 +2647,7 @@
     },
     {
       "vesselName": "HOANH SON ATLANTIC",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "HOANH SON ATLANTIC",
       "mmsi": "356276000",
       "latitude": -32.66841,
@@ -2683,7 +2667,7 @@
     },
     {
       "vesselName": "HONG FU",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "HONG FU",
       "mmsi": "477622700",
       "latitude": -38.01327,
@@ -2717,7 +2701,7 @@
     },
     {
       "vesselName": "HUAN HANG SHUN DA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "HUAN HANG SHUN DA",
       "mmsi": "414385000",
       "imo": "9646625",
@@ -2740,13 +2724,13 @@
       "lastLineupSeenAt": "2026-11-10T14:51:26.611Z",
       "aisName": "ILLOVO RIVER",
       "mmsi": "563301600",
-      "latitude": -32.58201,
-      "longitude": -60.78209,
+      "latitude": -32.58198,
+      "longitude": -60.78214,
       "speed": 0,
-      "heading": 329,
-      "course": 167.1,
-      "reportedAt": "2026-12-07 00:15:41.799490643 +0000 UTC",
-      "receivedAt": "2026-12-07T00:18:59.640Z",
+      "heading": 328,
+      "course": 172.3,
+      "reportedAt": "2026-12-08 18:30:41.606302371 +0000 UTC",
+      "receivedAt": "2026-12-08T18:30:44.604Z",
       "source": "AISStream",
       "imo": "9791951",
       "callsign": "9V7172",
@@ -2757,7 +2741,7 @@
     },
     {
       "vesselName": "IMPRESSION BAY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "IMPRESSION BAY",
       "mmsi": "477684500",
       "imo": "9722431",
@@ -2783,8 +2767,8 @@
       "imo": null,
       "callsign": "INTUITI",
       "aisDestination": null,
-      "shipType": 0,
-      "identityReportedAt": "2026-12-07 00:27:48.097929334 +0000 UTC",
+      "shipType": 37,
+      "identityReportedAt": "2026-12-08 18:28:44.051207972 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": -42.85318,
       "longitude": 147.35267,
@@ -2797,7 +2781,7 @@
     },
     {
       "vesselName": "IONA ISLAND",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "IONA ISLAND",
       "mmsi": "563302200",
       "latitude": -23.96183,
@@ -2841,7 +2825,7 @@
     },
     {
       "vesselName": "ISE HARMONY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ISE HARMONY",
       "mmsi": "563283800",
       "latitude": -32.66702,
@@ -2881,7 +2865,7 @@
     },
     {
       "vesselName": "JAHAN SISTERS 1",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "JAHAN SISTERS1",
       "mmsi": "405000430",
       "latitude": -32.98545,
@@ -2901,7 +2885,7 @@
     },
     {
       "vesselName": "JING LU HAI",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "JING LU HAI",
       "mmsi": "477301100",
       "latitude": -32.62597,
@@ -2941,7 +2925,7 @@
     },
     {
       "vesselName": "JOHNNY CASH",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "JOHNNY CASH",
       "mmsi": "538002999",
       "imo": "9386421",
@@ -2968,7 +2952,7 @@
       "callsign": "SVA9223",
       "aisDestination": "PIRAEUS",
       "shipType": 80,
-      "identityReportedAt": "2026-12-06 15:52:37.496587901 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:36:53.180023223 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 37.95845,
       "longitude": 23.61098,
@@ -3001,22 +2985,22 @@
     },
     {
       "vesselName": "KESARIA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "KESARIA",
       "mmsi": "428045000",
       "imo": "9667916",
       "callsign": "4XFY",
       "aisDestination": "HADERA PORT",
       "shipType": 52,
-      "identityReportedAt": "2026-12-07 00:15:00.920688682 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:40:47.790754817 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 32.47269,
-      "longitude": 34.88288,
+      "latitude": 32.47268,
+      "longitude": 34.88287,
       "speed": 0,
       "heading": 360,
       "course": 360,
-      "reportedAt": "2026-12-07 00:26:58.901764926 +0000 UTC",
-      "receivedAt": "2026-12-07T00:27:01.957Z",
+      "reportedAt": "2026-12-08 18:37:25.123831658 +0000 UTC",
+      "receivedAt": "2026-12-08T18:40:50.902Z",
       "source": "AISStream"
     },
     {
@@ -3061,7 +3045,7 @@
     },
     {
       "vesselName": "KN PHOENIX",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "KN PHOENIX",
       "mmsi": "352006849",
       "latitude": -32.60436,
@@ -3081,7 +3065,7 @@
     },
     {
       "vesselName": "KOM",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "KOM",
       "mmsi": "229255000",
       "latitude": -32.60329,
@@ -3125,7 +3109,7 @@
     },
     {
       "vesselName": "LA TONDA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "LATONA",
       "mmsi": "378113036",
       "latitude": 43.55659,
@@ -3225,7 +3209,7 @@
     },
     {
       "vesselName": "LEMAN TRADER",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "LEMAN TRADER",
       "mmsi": "373908000",
       "latitude": -32.66734,
@@ -3271,8 +3255,8 @@
       "imo": null,
       "callsign": "MJRJ9",
       "aisDestination": null,
-      "shipType": 0,
-      "identityReportedAt": "2026-12-07 00:29:29.014185397 +0000 UTC",
+      "shipType": 37,
+      "identityReportedAt": "2026-12-08 18:35:39.387211447 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 50.87041,
       "longitude": -1.30988,
@@ -3292,7 +3276,7 @@
       "callsign": "PE3581",
       "aisDestination": "LIENDEN",
       "shipType": 99,
-      "identityReportedAt": "2026-12-07 00:24:01.722436381 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:36:01.951831776 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 51.84578,
       "longitude": 5.82273,
@@ -3305,7 +3289,7 @@
     },
     {
       "vesselName": "LIBERTY BAY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "LILA INCHEON",
@@ -3349,7 +3333,7 @@
     },
     {
       "vesselName": "LMZ BIANCA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "LMZ BIANCA",
       "mmsi": "210528000",
       "latitude": -33.04785,
@@ -3363,7 +3347,7 @@
     },
     {
       "vesselName": "LOUISE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "LOUISE",
       "mmsi": "257887610",
       "imo": null,
@@ -3372,18 +3356,18 @@
       "shipType": 0,
       "identityReportedAt": "2026-12-05 01:13:09.486714487 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 59.26376,
-      "longitude": 11.04447,
+      "latitude": 59.2638,
+      "longitude": 11.04441,
       "speed": 0,
       "heading": 360,
       "course": 360,
-      "reportedAt": "2026-11-07 21:55:04.359670745 +0000 UTC",
-      "receivedAt": "2026-11-07T21:55:18.636Z",
+      "reportedAt": "2026-12-08 18:26:31.273035369 +0000 UTC",
+      "receivedAt": "2026-12-08T18:26:34.115Z",
       "source": "AISStream"
     },
     {
       "vesselName": "LOYALTY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "LOYALTY",
       "mmsi": "636014964",
       "latitude": -34.51716,
@@ -3423,7 +3407,7 @@
     },
     {
       "vesselName": "MADOROSU",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "MADOROSU",
       "mmsi": "563245900",
       "imo": "1024522",
@@ -3463,7 +3447,7 @@
     },
     {
       "vesselName": "MAHA AARTI",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "MAHA AARTI",
       "mmsi": "419093500",
       "latitude": -32.77251,
@@ -3483,7 +3467,7 @@
     },
     {
       "vesselName": "MAJESTIC VERA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "MAJESTIC VERA",
       "mmsi": "314781000",
       "latitude": -32.64024,
@@ -3561,7 +3545,7 @@
     },
     {
       "vesselName": "MARNAV ATHENA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "MATIN BEY",
@@ -3621,7 +3605,7 @@
     },
     {
       "vesselName": "MILOS I",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "MILOS I",
       "mmsi": "249686000",
       "latitude": -32.59743,
@@ -3675,7 +3659,7 @@
     },
     {
       "vesselName": "MISTRAL FLAME",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "MISTRAL FLAME",
       "mmsi": "636025688",
       "imo": "9907017",
@@ -3715,7 +3699,7 @@
     },
     {
       "vesselName": "MOCKINGBIRD",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "MOCKINGBIRD",
       "mmsi": "563158100",
       "latitude": -32.77259,
@@ -3755,7 +3739,7 @@
     },
     {
       "vesselName": "MOOKDA NAREE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "MOOKDA NAREE",
       "mmsi": "567097000",
       "latitude": -32.59744,
@@ -3778,13 +3762,13 @@
       "lastLineupSeenAt": "2026-10-27T12:09:24.271Z",
       "aisName": "MOUNT HIKURANGI",
       "mmsi": "477195600",
-      "latitude": -32.88003,
-      "longitude": -60.68399,
-      "speed": 12.8,
-      "heading": 172,
-      "course": 173.6,
-      "reportedAt": "2026-12-06 00:16:46.596231686 +0000 UTC",
-      "receivedAt": "2026-12-06T00:16:49.500Z",
+      "latitude": -33.1298,
+      "longitude": -60.49214,
+      "speed": 0.1,
+      "heading": 318,
+      "course": 108.9,
+      "reportedAt": "2026-12-08 18:34:11.502931853 +0000 UTC",
+      "receivedAt": "2026-12-08T18:34:14.534Z",
       "source": "AISStream",
       "imo": "9580039",
       "callsign": "VRMC8",
@@ -3815,7 +3799,7 @@
     },
     {
       "vesselName": "MTM NEW YORK",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "MTM NEW YORK",
       "mmsi": "564751000",
       "imo": "9749386",
@@ -3835,7 +3819,7 @@
     },
     {
       "vesselName": "MTM NEWPORT",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "MTM NEWPORT",
       "mmsi": "563059600",
       "latitude": -32.63046,
@@ -3869,7 +3853,7 @@
     },
     {
       "vesselName": "MYTIKAS",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "MYTIKAS",
       "mmsi": "311001163",
       "latitude": -33.12652,
@@ -3889,7 +3873,7 @@
     },
     {
       "vesselName": "NATALIE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "NATALIE M",
       "mmsi": "247061300",
       "imo": "9063859",
@@ -3933,7 +3917,7 @@
     },
     {
       "vesselName": "NESRIN AKSOY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "NESRIN AKSOY",
       "mmsi": "249606000",
       "imo": "1028217",
@@ -3973,7 +3957,7 @@
     },
     {
       "vesselName": "NEW VENTURE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "NEW VENTURE",
       "mmsi": "636016697",
       "imo": "9497622",
@@ -3992,7 +3976,7 @@
       "callsign": "VRTX3",
       "aisDestination": "FR NTE",
       "shipType": 70,
-      "identityReportedAt": "2026-12-07 00:26:25.552376508 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:38:28.720858052 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -4041,7 +4025,7 @@
     },
     {
       "vesselName": "NORD STARK",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "NORD STARK",
       "mmsi": "314582000",
       "latitude": -32.69043,
@@ -4061,7 +4045,7 @@
     },
     {
       "vesselName": "NORDIC COPENHAGEN",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "NORD COPENHAGEN",
       "mmsi": "219816000",
       "imo": "9979486",
@@ -4081,7 +4065,7 @@
     },
     {
       "vesselName": "NORDIC NANJING",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "NORDIC NANJING",
       "mmsi": "636093312",
       "latitude": -33.38514,
@@ -4121,7 +4105,7 @@
     },
     {
       "vesselName": "NORSE HOUSTON",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "NORSE HOUSTON",
       "mmsi": "373226000",
       "latitude": -32.65396,
@@ -4141,7 +4125,7 @@
     },
     {
       "vesselName": "NORTH ISLAND",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "NORTH ISLAND",
       "mmsi": "477681700",
       "latitude": -32.58429,
@@ -4261,7 +4245,7 @@
     },
     {
       "vesselName": "OCEAN HARVEST",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "OCEAN HARVEST PD198",
       "mmsi": "235064432",
       "imo": "9414682",
@@ -4270,13 +4254,13 @@
       "shipType": 30,
       "identityReportedAt": "2026-12-05 01:08:16.000241134 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 57.50503,
-      "longitude": -1.77119,
+      "latitude": 57.50509,
+      "longitude": -1.77122,
       "speed": 0,
       "heading": 360,
       "course": 360,
-      "reportedAt": "2026-12-06 15:54:15.577928949 +0000 UTC",
-      "receivedAt": "2026-12-06T15:54:18.541Z",
+      "reportedAt": "2026-12-08 18:40:46.469577562 +0000 UTC",
+      "receivedAt": "2026-12-08T18:40:49.446Z",
       "source": "AISStream"
     },
     {
@@ -4290,13 +4274,13 @@
       "shipType": 70,
       "identityReportedAt": "2026-11-28 23:57:23.549037532 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": -23.93445,
-      "longitude": -46.31457,
-      "speed": 0,
-      "heading": 291,
-      "course": 246.6,
-      "reportedAt": "2026-11-28 23:57:09.209601466 +0000 UTC",
-      "receivedAt": "2026-11-28T23:57:26.481Z",
+      "latitude": -33.21804,
+      "longitude": -60.28117,
+      "speed": 9.8,
+      "heading": 28,
+      "course": 29.8,
+      "reportedAt": "2026-12-08 18:28:56.090191859 +0000 UTC",
+      "receivedAt": "2026-12-08T18:28:59.018Z",
       "source": "AISStream"
     },
     {
@@ -4327,8 +4311,8 @@
       "imo": null,
       "callsign": "XPI4748",
       "aisDestination": null,
-      "shipType": 0,
-      "identityReportedAt": "2026-12-07 00:27:38.581239778 +0000 UTC",
+      "shipType": 36,
+      "identityReportedAt": "2026-12-08 18:40:34.847434188 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 56.16682,
       "longitude": 10.22197,
@@ -4341,7 +4325,7 @@
     },
     {
       "vesselName": "OM BORNEO",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "OM BORNEO",
       "mmsi": "232063279",
       "latitude": -34.75292,
@@ -4361,14 +4345,14 @@
     },
     {
       "vesselName": "OPERA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "OPERA",
       "mmsi": "319258700",
       "imo": "1012933",
       "callsign": "ZGKQ9",
       "aisDestination": "ES BCN",
       "shipType": 37,
-      "identityReportedAt": "2026-12-07 00:31:30.073872763 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:34:58.535549676 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 41.36916,
       "longitude": 2.18559,
@@ -4388,7 +4372,7 @@
       "callsign": "WDQ9629",
       "aisDestination": null,
       "shipType": 90,
-      "identityReportedAt": "2026-11-20 15:42:09.19699142 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:40:19.169462083 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -4439,8 +4423,8 @@
       "imo": null,
       "callsign": "OP2195",
       "aisDestination": null,
-      "shipType": 0,
-      "identityReportedAt": "2026-12-07 00:26:11.963635004 +0000 UTC",
+      "shipType": 37,
+      "identityReportedAt": "2026-12-08 18:39:09.167936306 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 51.23316,
       "longitude": 4.41503,
@@ -4509,7 +4493,7 @@
     },
     {
       "vesselName": "PARIS TRADER",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "PARIS TRADER",
       "mmsi": "352002465",
       "imo": "9945514",
@@ -4529,7 +4513,7 @@
     },
     {
       "vesselName": "PCT ARTEMIS",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "PCT ARTEMIS",
       "mmsi": "356159000",
       "imo": "9499486",
@@ -4549,27 +4533,27 @@
     },
     {
       "vesselName": "PELAGIA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "PELAGIE",
       "mmsi": "244615313",
       "imo": null,
       "callsign": "PD8752",
       "aisDestination": null,
       "shipType": 37,
-      "identityReportedAt": "2026-12-07 00:27:22.313262568 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:33:26.630602778 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 52.76918,
       "longitude": 5.11806,
       "speed": 0,
       "heading": 360,
       "course": 360,
-      "reportedAt": "2026-12-07 00:26:28.74408016 +0000 UTC",
-      "receivedAt": "2026-12-07T00:27:25.349Z",
+      "reportedAt": "2026-12-08 18:39:18.733673767 +0000 UTC",
+      "receivedAt": "2026-12-08T18:39:21.581Z",
       "source": "AISStream"
     },
     {
       "vesselName": "PIRRIHIOS",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "PIRRIHIOS",
       "mmsi": "636017923",
       "imo": "9553804",
@@ -4649,7 +4633,7 @@
     },
     {
       "vesselName": "PRELUDE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "PRELUDE",
       "mmsi": "563335100",
       "latitude": -32.69142,
@@ -4716,7 +4700,7 @@
       "callsign": "WDJ5534",
       "aisDestination": null,
       "shipType": 54,
-      "identityReportedAt": "2026-12-07 00:28:24.462824584 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:35:26.210589375 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 45.56837,
       "longitude": -122.71715,
@@ -4729,7 +4713,7 @@
     },
     {
       "vesselName": "PS IMABARI",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "PS IMABARI",
       "mmsi": "538009715",
       "latitude": -33.50614,
@@ -4749,7 +4733,7 @@
     },
     {
       "vesselName": "PVT GLORIA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "PVT GLORIA",
       "mmsi": "352003518",
       "latitude": -32.69619,
@@ -4763,7 +4747,17 @@
     },
     {
       "vesselName": "QUEEN LILA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
+      "aisName": "QUEEN LILA",
+      "mmsi": "312107000",
+      "latitude": -32.77381,
+      "longitude": -60.71828,
+      "speed": 1.2,
+      "heading": 331,
+      "course": 295.7,
+      "reportedAt": "2026-12-08 18:40:05.203625177 +0000 UTC",
+      "receivedAt": "2026-12-08T18:40:08.297Z",
+      "source": "AISStream"
     },
     {
       "vesselName": "R SKYWALKER",
@@ -4811,7 +4805,7 @@
     },
     {
       "vesselName": "RISOLUTO",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "RISOLUTO",
       "mmsi": "352005932",
       "imo": "1036549",
@@ -4831,7 +4825,7 @@
     },
     {
       "vesselName": "RIZIK BEY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "RIZIK BEY",
       "mmsi": "667002312",
       "latitude": -32.68225,
@@ -4891,7 +4885,7 @@
     },
     {
       "vesselName": "ROZTOCZE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ROZTOCZE",
       "mmsi": "311379000",
       "latitude": -33.05135,
@@ -4905,7 +4899,7 @@
     },
     {
       "vesselName": "RUBY STAR",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "RUBY STAR",
       "mmsi": "212090000",
       "imo": "9523512",
@@ -4952,12 +4946,12 @@
       "callsign": "V7YE3",
       "aisDestination": "DE BRE",
       "shipType": 70,
-      "identityReportedAt": "2026-12-07 00:25:28.90634514 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:25:24.664962137 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
       "vesselName": "SAKIZAYA UNICORN",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "SAKIZAYA YOUTH",
@@ -5021,7 +5015,7 @@
     },
     {
       "vesselName": "SANTA VENERA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "SANTA VENERA",
       "mmsi": "256654000",
       "imo": "9977971",
@@ -5041,11 +5035,11 @@
     },
     {
       "vesselName": "SC DIAMOND",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z"
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z"
     },
     {
       "vesselName": "SCARLET STORK",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "SCARLET STORK",
       "mmsi": "355412000",
       "imo": "9865336",
@@ -5065,7 +5059,7 @@
     },
     {
       "vesselName": "SCORPIO CONFIDENCE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "SCORPIO CONFIDENCE",
       "mmsi": "538008493",
       "latitude": -32.73656,
@@ -5109,7 +5103,7 @@
     },
     {
       "vesselName": "SDM QUANZHOU",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "SDM QUANZHOU",
       "mmsi": "636022820",
       "latitude": -32.696,
@@ -5129,7 +5123,7 @@
     },
     {
       "vesselName": "SEA BRAVERY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "SEA BRAVERY",
       "mmsi": "538008207",
       "latitude": 28.2164,
@@ -5169,7 +5163,7 @@
     },
     {
       "vesselName": "SEA MARK",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "SEA MARK",
       "mmsi": "538012611",
       "imo": "9583847",
@@ -5189,7 +5183,7 @@
     },
     {
       "vesselName": "SEA PRIDE I",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "SEAPRIDE",
       "mmsi": "229365000",
       "imo": "9629562",
@@ -5249,7 +5243,7 @@
     },
     {
       "vesselName": "SHAKESPEARE BAY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "SHAKESPEARE BAY",
       "mmsi": "563310500",
       "latitude": -22.89357,
@@ -5333,7 +5327,7 @@
     },
     {
       "vesselName": "SOUTH SPIRIT",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "SOUTH SPIRIT",
       "mmsi": "268264200",
       "imo": "9171125",
@@ -5373,7 +5367,7 @@
     },
     {
       "vesselName": "STABILITY",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "STABILITY",
       "mmsi": "636019011",
       "latitude": -32.65404,
@@ -5393,7 +5387,7 @@
     },
     {
       "vesselName": "STAR ASTRID",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "STAR ASTRID",
       "mmsi": "538006910",
       "latitude": -24.13388,
@@ -5413,7 +5407,7 @@
     },
     {
       "vesselName": "STAR EVELINA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "STAR EVELINA",
       "mmsi": "636025781",
       "latitude": -32.68686,
@@ -5453,22 +5447,22 @@
     },
     {
       "vesselName": "STAR VIRGINIA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "STAR VIRGINIA",
       "mmsi": "636020417",
       "imo": "9698874",
       "callsign": "D5ZD4",
-      "aisDestination": "ARROS",
+      "aisDestination": "ZONA COMUN",
       "shipType": 70,
-      "identityReportedAt": "2026-12-06 00:12:23.20236338 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:25:53.881729468 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": -32.98541,
-      "longitude": -60.61626,
-      "speed": 0,
-      "heading": 340,
-      "course": 172.2,
-      "reportedAt": "2026-12-07 00:26:20.651627675 +0000 UTC",
-      "receivedAt": "2026-12-07T00:26:23.436Z",
+      "latitude": -34.58011,
+      "longitude": -58.27044,
+      "speed": 11.2,
+      "heading": 139,
+      "course": 135.6,
+      "reportedAt": "2026-12-08 18:36:48.251553756 +0000 UTC",
+      "receivedAt": "2026-12-08T18:36:51.032Z",
       "source": "AISStream"
     },
     {
@@ -5493,7 +5487,7 @@
     },
     {
       "vesselName": "STI QUEENS",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "STI QUEENS",
       "mmsi": "538005416",
       "latitude": -32.77277,
@@ -5552,7 +5546,7 @@
       "callsign": null,
       "aisDestination": null,
       "shipType": 37,
-      "identityReportedAt": "2026-12-07 00:29:35.603971012 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:29:35.738259255 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 47.64854,
       "longitude": -122.32627,
@@ -5565,7 +5559,7 @@
     },
     {
       "vesselName": "SWIFT HANGZHOU",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "SWIFT HANGZHOU",
       "mmsi": "636020136",
       "latitude": -32.77565,
@@ -5625,7 +5619,7 @@
     },
     {
       "vesselName": "TEGEA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "TEGEA",
       "mmsi": "319132300",
       "imo": "9478937",
@@ -5665,7 +5659,7 @@
     },
     {
       "vesselName": "THEODORE JR",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "THEODORE JR",
       "mmsi": "351809000",
       "latitude": -34.74122,
@@ -5705,7 +5699,7 @@
     },
     {
       "vesselName": "TI DAWN",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "TI DAWN",
       "mmsi": "538013019",
       "latitude": -33.62826,
@@ -5745,7 +5739,7 @@
     },
     {
       "vesselName": "TOKYO SPIRIT",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "TOKYO SPIRIT",
       "mmsi": "538010750",
       "imo": "9669627",
@@ -5931,7 +5925,7 @@
     },
     {
       "vesselName": "ULTRA OSORNO",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "ULTRA OSORNO",
       "mmsi": "352001125",
       "imo": "9820996",
@@ -5971,7 +5965,7 @@
     },
     {
       "vesselName": "UMA NAREE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "UMA NAREE",
       "mmsi": "563261700",
       "latitude": -32.71313,
@@ -5991,7 +5985,7 @@
     },
     {
       "vesselName": "UOT HOUSTON",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "UOT HOUSTON",
       "mmsi": "538010731",
       "latitude": -34.73957,
@@ -6023,7 +6017,7 @@
     },
     {
       "vesselName": "V ISALOS",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "V ISALOS",
       "mmsi": "538007973",
       "latitude": -32.62513,
@@ -6043,7 +6037,7 @@
     },
     {
       "vesselName": "VANTAGE ROSE",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "VANTAGE ROSE",
       "mmsi": "636024394",
       "latitude": -33.35062,
@@ -6063,16 +6057,16 @@
     },
     {
       "vesselName": "VAST ATLANTIC",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "VAST ATLANTIC",
       "mmsi": "636022803",
-      "latitude": -33.4509,
-      "longitude": -60.03355,
-      "speed": 13.7,
-      "heading": 125,
-      "course": 123.3,
-      "reportedAt": "2026-11-20 00:48:32.656617611 +0000 UTC",
-      "receivedAt": "2026-11-20T00:48:35.725Z",
+      "latitude": -29.82891,
+      "longitude": 31.1578,
+      "speed": 10.7,
+      "heading": 70,
+      "course": 68.4,
+      "reportedAt": "2026-12-08 18:21:21.244732349 +0000 UTC",
+      "receivedAt": "2026-12-08T18:21:24.048Z",
       "source": "AISStream",
       "imo": "9406714",
       "callsign": "5LKN5",
@@ -6103,14 +6097,14 @@
     },
     {
       "vesselName": "VELSHEDA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "VELSHEDA",
       "mmsi": "234429000",
       "imo": "1006001",
       "callsign": "MWVT6",
       "aisDestination": "D",
       "shipType": 36,
-      "identityReportedAt": "2026-12-06 00:02:58.066766111 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:38:45.444656678 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 39.5647,
       "longitude": 2.63977,
@@ -6123,7 +6117,7 @@
     },
     {
       "vesselName": "VITAKOSMOS",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "VITAKOSMOS",
       "mmsi": "636018669",
       "latitude": -32.77265,
@@ -6143,7 +6137,7 @@
     },
     {
       "vesselName": "VORAS",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "VORAS",
       "mmsi": "314693000",
       "latitude": -34.55447,
@@ -6197,7 +6191,7 @@
     },
     {
       "vesselName": "WISTERIA",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "WISTERIA ACE",
       "mmsi": "431150000",
       "imo": "9355197",
@@ -6224,7 +6218,7 @@
       "callsign": "SF6352",
       "aisDestination": null,
       "shipType": 37,
-      "identityReportedAt": "2026-12-07 00:30:15.048649828 +0000 UTC",
+      "identityReportedAt": "2026-12-08 18:30:08.17800433 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 57.70584,
       "longitude": 11.65818,
@@ -6237,7 +6231,7 @@
     },
     {
       "vesselName": "XH DREAM",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "XH DREAM",
       "mmsi": "636024140",
       "latitude": -32.61621,
@@ -6257,7 +6251,7 @@
     },
     {
       "vesselName": "XIN HAI TONG 812",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "XIN HAI TONG 812",
       "mmsi": "636021661",
       "latitude": -32.68722,
@@ -6361,7 +6355,7 @@
     },
     {
       "vesselName": "YUAN HAI JIN LU",
-      "lastLineupSeenAt": "2026-12-07T00:11:52.432Z",
+      "lastLineupSeenAt": "2026-12-08T18:20:56.151Z",
       "aisName": "YUAN HAI JIN LU",
       "mmsi": "412205000",
       "latitude": -32.62526,
