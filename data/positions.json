@@ -1,43 +1,1619 @@
 {
-  "generatedAt": "2026-12-18T22:17:47.371Z",
+  "generatedAt": "2026-12-19T12:21:17.389Z",
   "collector": {
-    "startedAt": "2026-12-18T21:57:46.526Z",
+    "startedAt": "2026-12-19T12:01:14.606Z",
     "durationMinutes": 20,
     "lineupVessels": 168,
     "trackedVessels": 422,
-    "messagesReceived": 45200,
-    "matchedMessages": 181,
-    "staticIdentityMessages": 44565,
-    "identitiesLearned": 4,
-    "identifiedVessels": 285,
+    "messagesReceived": 45167,
+    "matchedMessages": 116,
+    "staticIdentityMessages": 44541,
+    "identitiesLearned": 1,
+    "identifiedVessels": 287,
     "diagnostics": {
       "strategy": "Argentina regional + known MMSI + global static discovery",
-      "connectionErrors": 0,
+      "connectionErrors": 388,
       "serverResponses": [],
       "streams": {
         "argentina-regional": {
           "connections": 1,
-          "frames": 789,
-          "validMessages": 789,
+          "frames": 788,
+          "validMessages": 788,
           "parseErrors": 0,
           "inactiveReconnects": 0,
-          "closes": []
+          "closes": [
+            {
+              "code": 1006,
+              "reason": "No reason"
+            }
+          ]
         },
         "global-static-discovery": {
           "connections": 1,
-          "frames": 44314,
-          "validMessages": 44314,
+          "frames": 44292,
+          "validMessages": 44292,
           "parseErrors": 0,
-          "inactiveReconnects": 0,
-          "closes": []
+          "inactiveReconnects": 1,
+          "closes": [
+            {
+              "code": 1006,
+              "reason": "No reason"
+            }
+          ]
         },
         "known-mmsi-1": {
           "connections": 1,
-          "frames": 97,
-          "validMessages": 97,
+          "frames": 87,
+          "validMessages": 87,
           "parseErrors": 0,
           "inactiveReconnects": 0,
-          "closes": []
+          "closes": [
+            {
+              "code": 1006,
+              "reason": "No reason"
+            }
+          ]
+        },
+        "known-mmsi-2": {
+          "connections": 0,
+          "frames": 0,
+          "validMessages": 0,
+          "parseErrors": 0,
+          "inactiveReconnects": 0,
+          "closes": [
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            },
+            {
+              "code": 1006,
+              "reason": "No reason"
+            }
+          ]
         }
       }
     },
@@ -100,16 +1676,16 @@
     },
     {
       "vesselName": "ADMIRAL REIWA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "ADMIRAL REIWA",
       "mmsi": "636020148",
-      "latitude": -32.63604,
-      "longitude": -60.74257,
-      "speed": 0.1,
-      "heading": 337,
-      "course": 196.3,
-      "reportedAt": "2026-12-18 12:44:17.161757902 +0000 UTC",
-      "receivedAt": "2026-12-18T12:56:25.061Z",
+      "latitude": -32.58448,
+      "longitude": -60.77975,
+      "speed": 0,
+      "heading": 324,
+      "course": 195.7,
+      "reportedAt": "2026-12-19 12:15:34.387024034 +0000 UTC",
+      "receivedAt": "2026-12-19T12:15:37.284Z",
       "source": "AISStream",
       "imo": "9897573",
       "callsign": "D5XX4",
@@ -140,7 +1716,7 @@
     },
     {
       "vesselName": "ADVENTURER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "ADVENTURE",
       "mmsi": "244850402",
       "imo": null,
@@ -160,11 +1736,11 @@
     },
     {
       "vesselName": "AEOLIA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "AFRICAN ARROW",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "AFRICAN JUNIPER",
@@ -188,7 +1764,7 @@
     },
     {
       "vesselName": "AFRICAN ROADRUNNER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "AFRICAN ROADRUNNER",
       "mmsi": "311001182",
       "latitude": -33.32882,
@@ -198,21 +1774,33 @@
       "course": 316.8,
       "reportedAt": "2026-12-18 22:02:20.382888414 +0000 UTC",
       "receivedAt": "2026-12-18T22:02:23.335Z",
-      "source": "AISStream"
+      "source": "AISStream",
+      "imo": "9691034",
+      "callsign": "C6FX4",
+      "aisDestination": "ARSLO",
+      "shipType": 70,
+      "identityReportedAt": "2026-12-19 12:20:42.0852123 +0000 UTC",
+      "identitySource": "AISStream static data"
     },
     {
       "vesselName": "AGATTI ISLAND",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "AGATTI ISLAND",
       "mmsi": "352006376",
-      "latitude": -32.71789,
-      "longitude": -60.72501,
+      "latitude": -32.71788,
+      "longitude": -60.72502,
       "speed": 0,
       "heading": 341,
       "course": 174.3,
-      "reportedAt": "2026-12-18 22:04:54.44781244 +0000 UTC",
-      "receivedAt": "2026-12-18T22:04:57.377Z",
-      "source": "AISStream"
+      "reportedAt": "2026-12-19 12:13:55.921728175 +0000 UTC",
+      "receivedAt": "2026-12-19T12:13:58.654Z",
+      "source": "AISStream",
+      "imo": "1057244",
+      "callsign": "3EA5157",
+      "aisDestination": "ARSLO",
+      "shipType": 70,
+      "identityReportedAt": "2026-12-19 12:02:41.840039685 +0000 UTC",
+      "identitySource": "AISStream static data"
     },
     {
       "vesselName": "AGERI",
@@ -275,9 +1863,9 @@
       "mmsi": "314800000",
       "imo": "9276731",
       "callsign": "8PTO2",
-      "aisDestination": "ARSLO",
+      "aisDestination": "LBBEY",
       "shipType": 70,
-      "identityReportedAt": "2026-11-26 17:00:15.985187811 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:15:43.975052248 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": -33.49872,
       "longitude": -59.95704,
@@ -290,11 +1878,11 @@
     },
     {
       "vesselName": "AK KHAIRA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "ALBERTO TOPIC",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "ALBERTO TOPIC",
       "mmsi": "538006286",
       "latitude": -32.69625,
@@ -314,7 +1902,7 @@
     },
     {
       "vesselName": "ALETHINI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "ALI M",
@@ -394,22 +1982,22 @@
     },
     {
       "vesselName": "AMARA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "AMARA",
       "mmsi": "319822000",
       "imo": "1001178",
       "callsign": "ZCOF3",
       "aisDestination": "US-LAUDERDALE",
       "shipType": 37,
-      "identityReportedAt": "2026-12-18 22:10:40.91809889 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:16:07.832431462 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 26.10117,
-      "longitude": -80.1195,
+      "latitude": 26.10124,
+      "longitude": -80.11944,
       "speed": 0,
       "heading": 164,
-      "course": 342.8,
-      "reportedAt": "2026-12-18 22:10:39.818801869 +0000 UTC",
-      "receivedAt": "2026-12-18T22:10:43.732Z",
+      "course": 150,
+      "reportedAt": "2026-12-19 12:16:47.197688409 +0000 UTC",
+      "receivedAt": "2026-12-19T12:16:49.986Z",
       "source": "AISStream"
     },
     {
@@ -474,7 +2062,7 @@
     },
     {
       "vesselName": "ANDALUCIA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "ANDREAS K",
@@ -498,22 +2086,22 @@
     },
     {
       "vesselName": "ANNELIESE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "ANNELIES",
       "mmsi": "244929727",
       "imo": null,
       "callsign": "PG3140",
       "aisDestination": "VEENDAM",
       "shipType": 79,
-      "identityReportedAt": "2026-12-18 22:03:33.985564964 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:09:17.737096786 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 52.51126,
-      "longitude": 6.05616,
+      "latitude": 52.62891,
+      "longitude": 6.05138,
       "speed": 0,
-      "heading": 322.3,
-      "course": 322.3,
-      "reportedAt": "2026-12-18 22:06:31.841762911 +0000 UTC",
-      "receivedAt": "2026-12-18T22:06:34.819Z",
+      "heading": 239,
+      "course": 239,
+      "reportedAt": "2026-12-19 12:15:17.574402709 +0000 UTC",
+      "receivedAt": "2026-12-19T12:15:20.486Z",
       "source": "AISStream"
     },
     {
@@ -572,7 +2160,7 @@
     },
     {
       "vesselName": "APOGEE ENDEAVOUR",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "APOGEE ENDEAVOUR",
       "mmsi": "372612000",
       "imo": "9553141",
@@ -581,13 +2169,13 @@
       "shipType": 70,
       "identityReportedAt": "2026-11-18 01:04:51.040425685 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": -32.70772,
-      "longitude": -60.72204,
-      "speed": 4.4,
-      "heading": 4,
-      "course": 2.1,
-      "reportedAt": "2026-11-18 15:51:50.86342794 +0000 UTC",
-      "receivedAt": "2026-11-18T15:51:53.955Z",
+      "latitude": -33.36731,
+      "longitude": -60.1098,
+      "speed": 9.2,
+      "heading": 296,
+      "course": 301.4,
+      "reportedAt": "2026-12-19 12:18:04.291725864 +0000 UTC",
+      "receivedAt": "2026-12-19T12:18:16.885Z",
       "source": "AISStream"
     },
     {
@@ -612,7 +2200,7 @@
     },
     {
       "vesselName": "AQUAMETEOR",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "AQUARUBY",
@@ -643,7 +2231,7 @@
       "callsign": "V7A4345",
       "aisDestination": "IE DUB",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:00:06.124867052 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:06:06.300716215 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": -33.2529,
       "longitude": -60.28118,
@@ -663,7 +2251,7 @@
       "callsign": "PFBZ",
       "aisDestination": "IJM/ASD",
       "shipType": 52,
-      "identityReportedAt": "2026-12-18 22:05:58.520129469 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:11:58.529386295 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 52.45906,
       "longitude": 4.58239,
@@ -683,7 +2271,7 @@
       "callsign": "V7ZB8",
       "aisDestination": "NLAMS",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:14:41.270787778 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:20:38.602486095 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": -32.69617,
       "longitude": -60.72284,
@@ -711,7 +2299,7 @@
       "callsign": "V7A6025",
       "aisDestination": "PL GDY",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:09:12.501392415 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:15:13.434882643 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -747,7 +2335,7 @@
       "callsign": "OT3992",
       "aisDestination": "HAMM",
       "shipType": 79,
-      "identityReportedAt": "2026-12-17 13:16:38.250701909 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:04:52.033716727 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 51.25224,
       "longitude": 4.40518,
@@ -787,7 +2375,7 @@
       "callsign": "ELOU4",
       "aisDestination": "FLISVOS",
       "shipType": 37,
-      "identityReportedAt": "2026-12-18 22:14:05.308229301 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:04:32.283937345 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 37.93074,
       "longitude": 23.68097,
@@ -820,7 +2408,7 @@
     },
     {
       "vesselName": "ASTURCON",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "ATALANDI",
@@ -876,15 +2464,15 @@
     },
     {
       "vesselName": "ATLANTIC PRESTIGE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "ATLANTIC SAKURA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "ATLANTIS TRADE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "BANGLAR AGRAJATRA",
@@ -908,7 +2496,7 @@
     },
     {
       "vesselName": "BBG BEIHAI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "BC AMBITION",
@@ -952,11 +2540,11 @@
     },
     {
       "vesselName": "BC MIRABEL",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "BC PISTI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "BC SERENITY",
@@ -980,11 +2568,19 @@
     },
     {
       "vesselName": "BEAGLE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
+      "aisName": "BEAGLE",
+      "mmsi": "244187474",
+      "imo": null,
+      "callsign": null,
+      "aisDestination": null,
+      "shipType": 0,
+      "identityReportedAt": "2026-12-19 12:13:49.600026722 +0000 UTC",
+      "identitySource": "AISStream static data"
     },
     {
       "vesselName": "BELMONDO",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "BENTLEY I",
@@ -1008,7 +2604,7 @@
     },
     {
       "vesselName": "BERGE ANNUPURI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "BERGE DAISETSU",
@@ -1093,7 +2689,7 @@
       "callsign": "DAWB",
       "aisDestination": "ROSTOCK",
       "shipType": 0,
-      "identityReportedAt": "2026-12-18 22:01:32.582586627 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:13:34.260491372 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 54.10042,
       "longitude": 12.10184,
@@ -1106,11 +2702,11 @@
     },
     {
       "vesselName": "BLUE BOSPORUS",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "BLUE HORIZON",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "BLUE HORIZON",
       "mmsi": "538008110",
       "imo": "9553062",
@@ -1119,18 +2715,18 @@
       "shipType": 70,
       "identityReportedAt": "2026-12-18 22:07:48.434772841 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 46.02717,
-      "longitude": -122.86952,
+      "latitude": 46.02718,
+      "longitude": -122.86957,
       "speed": 0,
       "heading": 139,
-      "course": 338,
-      "reportedAt": "2026-12-18 22:08:23.418599581 +0000 UTC",
-      "receivedAt": "2026-12-18T22:08:26.277Z",
+      "course": 38,
+      "reportedAt": "2026-12-19 12:16:42.939724896 +0000 UTC",
+      "receivedAt": "2026-12-19T12:16:45.681Z",
       "source": "AISStream"
     },
     {
       "vesselName": "BOCHEM HOUSTON",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "BOCHEM HOUSTON",
       "mmsi": "255915589",
       "imo": "9955428",
@@ -1210,7 +2806,7 @@
     },
     {
       "vesselName": "BOSTON TRADER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "BOW CHAIN",
@@ -1258,7 +2854,7 @@
     },
     {
       "vesselName": "BOW OCELOT",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "BRISTOL TRADER",
@@ -1283,7 +2879,7 @@
       "callsign": "PC8090",
       "aisDestination": null,
       "shipType": 37,
-      "identityReportedAt": "2026-12-18 22:17:13.571026641 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:11:12.959918839 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 52.31088,
       "longitude": 5.24931,
@@ -1323,7 +2919,7 @@
       "callsign": "FGA5831",
       "aisDestination": null,
       "shipType": 37,
-      "identityReportedAt": "2026-11-30 00:19:43.845889889 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:19:44.686572623 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 12.00698,
       "longitude": -61.76491,
@@ -1374,7 +2970,7 @@
     },
     {
       "vesselName": "CAPTAIN HADDOCK",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "CAPTAIN HADDOCK",
       "mmsi": "538008274",
       "latitude": -32.65408,
@@ -1420,8 +3016,8 @@
       "imo": null,
       "callsign": "DA7184",
       "aisDestination": null,
-      "shipType": 0,
-      "identityReportedAt": "2026-12-18 22:08:40.166637076 +0000 UTC",
+      "shipType": 37,
+      "identityReportedAt": "2026-12-19 12:14:40.169703145 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 52.45551,
       "longitude": 5.82441,
@@ -1468,7 +3064,7 @@
     },
     {
       "vesselName": "CHARIOTEER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "CHICAGO HARMONY",
@@ -1476,7 +3072,7 @@
     },
     {
       "vesselName": "CHIEF SEATTLE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "CHIEF SEATTLE",
       "mmsi": "352002066",
       "latitude": -32.77856,
@@ -1496,15 +3092,15 @@
     },
     {
       "vesselName": "CHRYSSA K",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "CL YELLOWSTONE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "COOL BREEZE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "COOL BREEZE",
       "mmsi": "368222910",
       "imo": null,
@@ -1512,7 +3108,15 @@
       "aisDestination": null,
       "shipType": 0,
       "identityReportedAt": "2026-12-18 22:03:31.608023984 +0000 UTC",
-      "identitySource": "AISStream static data"
+      "identitySource": "AISStream static data",
+      "latitude": 26.1202,
+      "longitude": -80.1224,
+      "speed": 0,
+      "heading": 91,
+      "course": 69.3,
+      "reportedAt": "2026-12-19 12:08:31.907080497 +0000 UTC",
+      "receivedAt": "2026-12-19T12:08:35.091Z",
+      "source": "AISStream"
     },
     {
       "vesselName": "COOPER ISLAND",
@@ -1556,31 +3160,41 @@
     },
     {
       "vesselName": "CRYSTAL",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "CRYSTALIA",
       "mmsi": "241300000",
       "imo": "9658874",
       "callsign": "SVBX7",
       "aisDestination": "USBAL",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:17:04.505233013 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:09:37.17904745 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 38.94702,
-      "longitude": -76.41397,
-      "speed": 0,
-      "heading": 345,
-      "course": 234.3,
-      "reportedAt": "2026-12-18 21:59:13.321243576 +0000 UTC",
-      "receivedAt": "2026-12-18T22:17:08.041Z",
+      "latitude": 39.18067,
+      "longitude": -76.44198,
+      "speed": 7.1,
+      "heading": 291,
+      "course": 293.6,
+      "reportedAt": "2026-12-19 12:17:29.98551211 +0000 UTC",
+      "receivedAt": "2026-12-19T12:17:32.750Z",
       "source": "AISStream"
     },
     {
       "vesselName": "CRYSTAL PIONEER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
+      "aisName": "CRYSTAL PIONEER",
+      "mmsi": "431254000",
+      "latitude": -33.62277,
+      "longitude": -59.75997,
+      "speed": 10.6,
+      "heading": 307,
+      "course": 304.7,
+      "reportedAt": "2026-12-19 12:17:44.037201723 +0000 UTC",
+      "receivedAt": "2026-12-19T12:17:48.966Z",
+      "source": "AISStream"
     },
     {
       "vesselName": "CS JENNA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "CS SATIRA",
@@ -1604,15 +3218,15 @@
     },
     {
       "vesselName": "CSSC YUAN JING",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "CULPEO",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "CYTA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "CYTA",
       "mmsi": "636023896",
       "latitude": -23.92549,
@@ -1626,7 +3240,7 @@
     },
     {
       "vesselName": "DAHLIA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "DAHLIA",
       "mmsi": "270798000",
       "latitude": 45.4239,
@@ -1646,7 +3260,7 @@
     },
     {
       "vesselName": "DAIWAN FORTUNE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "DAIWAN FORTUNE",
       "mmsi": "354101000",
       "imo": "9713820",
@@ -1666,22 +3280,22 @@
     },
     {
       "vesselName": "DARYA NEETI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "DARYA NEETI",
       "mmsi": "477260400",
       "imo": "9828869",
       "callsign": "VRYC3",
       "aisDestination": "AR SLO",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:14:37.794147613 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:20:41.351516035 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": -32.73674,
-      "longitude": -60.72622,
+      "latitude": -32.73673,
+      "longitude": -60.72623,
       "speed": 0,
       "heading": 357,
-      "course": 173.7,
-      "reportedAt": "2026-12-18 22:16:19.541045527 +0000 UTC",
-      "receivedAt": "2026-12-18T22:16:22.524Z",
+      "course": 176.3,
+      "reportedAt": "2026-12-19 12:19:26.801125755 +0000 UTC",
+      "receivedAt": "2026-12-19T12:20:44.331Z",
       "source": "AISStream"
     },
     {
@@ -1710,15 +3324,23 @@
     },
     {
       "vesselName": "DIAMANTI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "DIAMANT",
       "mmsi": "341927000",
       "imo": null,
-      "callsign": null,
+      "callsign": "V4GZ3",
       "aisDestination": null,
-      "shipType": 0,
-      "identityReportedAt": "2026-12-18 22:10:01.096220544 +0000 UTC",
-      "identitySource": "AISStream static data"
+      "shipType": 36,
+      "identityReportedAt": "2026-12-19 12:16:01.013978147 +0000 UTC",
+      "identitySource": "AISStream static data",
+      "latitude": 14.07708,
+      "longitude": -60.95983,
+      "speed": 0.4,
+      "heading": 152.3,
+      "course": 152.3,
+      "reportedAt": "2026-12-19 12:07:56.026193236 +0000 UTC",
+      "receivedAt": "2026-12-19T12:16:04.204Z",
+      "source": "AISStream"
     },
     {
       "vesselName": "DIMITRA M",
@@ -1742,7 +3364,7 @@
     },
     {
       "vesselName": "DISCOVERER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "DISCOVERER",
       "mmsi": "255917286",
       "latitude": 24.11723,
@@ -1802,15 +3424,15 @@
     },
     {
       "vesselName": "DUBAI NATURE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "DUCHESS LILY",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "EASTERN JUNIPER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "EB GRAND",
@@ -1821,7 +3443,7 @@
       "callsign": "VRWF6",
       "aisDestination": "US PPO",
       "shipType": 70,
-      "identityReportedAt": "2026-12-17 13:14:19.426580213 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:02:18.479456184 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 38.95692,
       "longitude": -76.41183,
@@ -1876,7 +3498,7 @@
     },
     {
       "vesselName": "EPIC C",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "EPIC HARMONY",
@@ -1940,25 +3562,25 @@
     },
     {
       "vesselName": "EVA ISTANBUL",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "EVER MAJESTY",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "EVER MAJESTY",
       "mmsi": "538009583",
-      "latitude": -32.62535,
+      "latitude": -32.62537,
       "longitude": -60.7535,
       "speed": 0,
       "heading": 348,
-      "course": 256.7,
-      "reportedAt": "2026-12-18 22:17:19.766887532 +0000 UTC",
-      "receivedAt": "2026-12-18T22:17:22.566Z",
+      "course": 93,
+      "reportedAt": "2026-12-19 12:02:23.687611834 +0000 UTC",
+      "receivedAt": "2026-12-19T12:02:26.689Z",
       "source": "AISStream"
     },
     {
       "vesselName": "F CHARM",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "FALKONERA",
@@ -1982,7 +3604,7 @@
     },
     {
       "vesselName": "FEDERAL TYNE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "FEDERAL TYNE",
       "mmsi": "538004750",
       "latitude": -32.75412,
@@ -2002,7 +3624,7 @@
     },
     {
       "vesselName": "FIJI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "FIRST MARGAUX",
@@ -2050,11 +3672,11 @@
     },
     {
       "vesselName": "FYNBOS GALAXY",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "GENERAL GUISAN",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "GEORGIA ATH",
@@ -2078,7 +3700,7 @@
     },
     {
       "vesselName": "GHALA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "GINGA LYNX",
@@ -2122,15 +3744,15 @@
     },
     {
       "vesselName": "GINGA PANTHER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "GINGA PUMA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "GINGA THRESHER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "GINGA THRESHER",
       "mmsi": "538008391",
       "latitude": -32.79976,
@@ -2150,7 +3772,7 @@
     },
     {
       "vesselName": "GINGA TIGER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "GIRASOLE RIVER",
@@ -2218,7 +3840,7 @@
     },
     {
       "vesselName": "GOBY",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "GOLDEN ARSENAL",
@@ -2262,7 +3884,7 @@
     },
     {
       "vesselName": "GOLDEN FORTUNE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "GOLDEN FURIOUS",
@@ -2306,7 +3928,7 @@
     },
     {
       "vesselName": "GRACE C",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "GRACE C",
       "mmsi": "636015884",
       "latitude": -23.92497,
@@ -2320,7 +3942,7 @@
     },
     {
       "vesselName": "GREAT INTELLIGENCE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "GREAT PIONEER",
@@ -2428,7 +4050,7 @@
     },
     {
       "vesselName": "HANZE GDANSK",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "HANZE GDANSK",
       "mmsi": "246894000",
       "latitude": -32.67514,
@@ -2443,7 +4065,7 @@
       "callsign": "PCRT",
       "aisDestination": "AR SLO",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:14:12.320844708 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:14:13.797899791 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -2468,15 +4090,15 @@
     },
     {
       "vesselName": "HARILAOS JUNIOR",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "HASAN J",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "HD STAR",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "HL COURAGE",
@@ -2534,7 +4156,7 @@
     },
     {
       "vesselName": "HOUYOSHI PARK",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "HOUYOSHI PARK",
       "mmsi": "636017424",
       "latitude": -32.59716,
@@ -2614,7 +4236,7 @@
     },
     {
       "vesselName": "INDEPENDENT",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "INDEPENDENT",
       "mmsi": "244182422",
       "imo": null,
@@ -2623,26 +4245,26 @@
       "shipType": 80,
       "identityReportedAt": "2026-12-18 22:16:14.531241165 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 51.8958,
-      "longitude": 4.38589,
-      "speed": 10.2,
-      "heading": 102,
-      "course": 102.8,
-      "reportedAt": "2026-12-18 22:14:12.856778959 +0000 UTC",
-      "receivedAt": "2026-12-18T22:16:17.491Z",
+      "latitude": 51.81786,
+      "longitude": 5.26108,
+      "speed": 6.8,
+      "heading": 82,
+      "course": 86.4,
+      "reportedAt": "2026-12-19 12:17:09.950272157 +0000 UTC",
+      "receivedAt": "2026-12-19T12:17:12.522Z",
       "source": "AISStream"
     },
     {
       "vesselName": "IOLCOS COMMANDER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "IOLE R",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "IONA ISLAND",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "IONA ISLAND",
       "mmsi": "563302200",
       "latitude": -23.96183,
@@ -2713,7 +4335,7 @@
       "callsign": "9V6083",
       "aisDestination": "TAURANGA",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:07:55.454259541 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:07:55.41836232 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": -32.58444,
       "longitude": -60.77995,
@@ -2746,15 +4368,15 @@
     },
     {
       "vesselName": "JIANGMEN TRADER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "JIN HAI HE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "JIN LI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "JING LU HAI",
@@ -2805,7 +4427,7 @@
       "callsign": "SVA9223",
       "aisDestination": "PIRAEUS",
       "shipType": 80,
-      "identityReportedAt": "2026-12-18 22:12:18.903827553 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:20:50.54566539 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 37.95845,
       "longitude": 23.61098,
@@ -2818,7 +4440,7 @@
     },
     {
       "vesselName": "KARAMEL",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "KARAMEL",
       "mmsi": "314690000",
       "imo": "9316921",
@@ -2827,33 +4449,33 @@
       "shipType": 70,
       "identityReportedAt": "2026-12-18 12:49:03.973626011 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": -32.68065,
-      "longitude": -60.71023,
+      "latitude": -32.68052,
+      "longitude": -60.71,
       "speed": 0,
-      "heading": 270,
-      "course": 239.6,
-      "reportedAt": "2026-12-18 12:57:27.954192718 +0000 UTC",
-      "receivedAt": "2026-12-18T12:57:30.867Z",
+      "heading": 269,
+      "course": 191.4,
+      "reportedAt": "2026-12-19 12:18:38.518483306 +0000 UTC",
+      "receivedAt": "2026-12-19T12:18:41.687Z",
       "source": "AISStream"
     },
     {
       "vesselName": "KEDROS",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "KEDROS",
       "mmsi": "241863000",
       "imo": "9954096",
       "callsign": "SVB4340",
       "aisDestination": "AGIOI THEOD. GREECE",
       "shipType": 52,
-      "identityReportedAt": "2026-12-18 12:56:54.417696622 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:02:57.363161703 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 37.90934,
-      "longitude": 23.09661,
-      "speed": 4.8,
-      "heading": 115,
-      "course": 121.4,
-      "reportedAt": "2026-12-18 22:13:36.495694629 +0000 UTC",
-      "receivedAt": "2026-12-18T22:13:39.369Z",
+      "latitude": 37.9142,
+      "longitude": 23.08478,
+      "speed": 1.7,
+      "heading": 47,
+      "course": 50.4,
+      "reportedAt": "2026-12-19 12:20:22.663307299 +0000 UTC",
+      "receivedAt": "2026-12-19T12:20:25.671Z",
       "source": "AISStream"
     },
     {
@@ -2893,7 +4515,7 @@
       "callsign": "D5WB2",
       "aisDestination": "FR LRT",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 12:53:27.963487887 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:17:28.483049099 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -2982,21 +4604,27 @@
     },
     {
       "vesselName": "LADY KATERINA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "LADY SACHA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "LADY SACHA",
       "mmsi": "314542000",
-      "latitude": -32.80676,
-      "longitude": -60.6984,
-      "speed": 0.1,
-      "heading": 342,
-      "course": 316.3,
-      "reportedAt": "2026-12-18 12:59:40.144139311 +0000 UTC",
-      "receivedAt": "2026-12-18T12:59:42.943Z",
-      "source": "AISStream"
+      "latitude": -32.77247,
+      "longitude": -60.72056,
+      "speed": 0,
+      "heading": 338,
+      "course": 16.6,
+      "reportedAt": "2026-12-19 12:20:56.753226778 +0000 UTC",
+      "receivedAt": "2026-12-19T12:20:59.655Z",
+      "source": "AISStream",
+      "imo": "9299460",
+      "callsign": "8PAZ7",
+      "aisDestination": "ARSLO",
+      "shipType": 70,
+      "identityReportedAt": "2026-12-19 12:06:43.238967306 +0000 UTC",
+      "identitySource": "AISStream static data"
     },
     {
       "vesselName": "LARDOS",
@@ -3060,7 +4688,7 @@
     },
     {
       "vesselName": "LEMESSOS QUEEN",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "LESTARI KUALA LUMPUR",
@@ -3111,7 +4739,7 @@
       "callsign": "WDJ3160",
       "aisDestination": null,
       "shipType": 30,
-      "identityReportedAt": "2026-12-18 22:12:37.83488618 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:18:46.105332619 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -3136,15 +4764,15 @@
     },
     {
       "vesselName": "LILA SHANGHAI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "LIMA TRADER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "LJUTA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "LJUTA",
       "mmsi": "376961000",
       "imo": "9672210",
@@ -3152,7 +4780,15 @@
       "aisDestination": "AR RAM",
       "shipType": 70,
       "identityReportedAt": "2026-12-18 21:58:04.506831196 +0000 UTC",
-      "identitySource": "AISStream static data"
+      "identitySource": "AISStream static data",
+      "latitude": -33.46563,
+      "longitude": -60.00153,
+      "speed": 0,
+      "heading": 301,
+      "course": 83.6,
+      "reportedAt": "2026-12-19 12:13:55.309697447 +0000 UTC",
+      "receivedAt": "2026-12-19T12:13:58.060Z",
+      "source": "AISStream"
     },
     {
       "vesselName": "LM ATHENA",
@@ -3270,11 +4906,11 @@
     },
     {
       "vesselName": "MAERSK CYPRUS",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MAERSK KATALIN",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MAGIC CHEMIST",
@@ -3338,11 +4974,11 @@
     },
     {
       "vesselName": "MARCO",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MARCOS DIAS",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MARITEA",
@@ -3405,20 +5041,20 @@
       "callsign": "5LIU7",
       "aisDestination": "RU ULU",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:09:01.527451264 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:21:03.456920706 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
       "vesselName": "MEGHNA VICTORY",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MERCHIA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MERCURY ISLAND",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MILOS I",
@@ -3442,7 +5078,7 @@
     },
     {
       "vesselName": "MINIMATA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MINNEAPOLIS MIYO",
@@ -3466,7 +5102,7 @@
     },
     {
       "vesselName": "MINOAN HILL",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MISTRAL FLAME",
@@ -3570,7 +5206,7 @@
     },
     {
       "vesselName": "MOUNT HOOD",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "MOUNT HOOD",
       "mmsi": "368214190",
       "imo": "1279899",
@@ -3579,13 +5215,13 @@
       "shipType": 52,
       "identityReportedAt": "2026-12-18 22:11:18.384860241 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 37.79216,
+      "latitude": 37.79218,
       "longitude": -122.28468,
       "speed": 0,
-      "heading": 179,
-      "course": 181.7,
-      "reportedAt": "2026-12-18 22:16:48.284023778 +0000 UTC",
-      "receivedAt": "2026-12-18T22:16:51.280Z",
+      "heading": 180,
+      "course": 187.4,
+      "reportedAt": "2026-12-19 12:16:38.976698507 +0000 UTC",
+      "receivedAt": "2026-12-19T12:16:41.415Z",
       "source": "AISStream"
     },
     {
@@ -3650,11 +5286,11 @@
     },
     {
       "vesselName": "MTM SAVANNAH",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MTM TORTOLA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MURMURE",
@@ -3672,7 +5308,7 @@
     },
     {
       "vesselName": "MYKONOS SEAS",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "MYTIKAS",
@@ -3736,7 +5372,7 @@
     },
     {
       "vesselName": "ND MARITSA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "NESRIN AKSOY",
@@ -3760,11 +5396,11 @@
     },
     {
       "vesselName": "NEW ENDEAVOR",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "NEW LEADER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "NEW LEADER",
       "mmsi": "636022366",
       "latitude": -32.96156,
@@ -3784,11 +5420,11 @@
     },
     {
       "vesselName": "NEW OSHIMA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "NEW VENTURE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "NEW VENTURE",
       "mmsi": "636016697",
       "imo": "9497622",
@@ -3797,13 +5433,13 @@
       "shipType": 70,
       "identityReportedAt": "2026-11-30 19:18:09.789274894 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": -33.12535,
-      "longitude": -60.49698,
+      "latitude": -33.1221,
+      "longitude": -60.51081,
       "speed": 0,
-      "heading": 324,
-      "course": 240.4,
-      "reportedAt": "2026-12-18 12:51:51.876106884 +0000 UTC",
-      "receivedAt": "2026-12-18T12:51:55.018Z",
+      "heading": 330,
+      "course": 250.6,
+      "reportedAt": "2026-12-19 12:08:15.422897221 +0000 UTC",
+      "receivedAt": "2026-12-19T12:08:18.299Z",
       "source": "AISStream"
     },
     {
@@ -3815,7 +5451,7 @@
       "callsign": "VRTX3",
       "aisDestination": "FR NTE",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:15:24.609735414 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:15:25.595055772 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -3844,7 +5480,7 @@
     },
     {
       "vesselName": "NORD COPENHAGEN",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "NORD STARK",
@@ -3995,7 +5631,7 @@
       "callsign": "2BAK6",
       "aisDestination": "SKAGEN",
       "shipType": 30,
-      "identityReportedAt": "2026-12-18 22:08:09.46742989 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:02:16.535554841 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 57.50508,
       "longitude": -1.77127,
@@ -4008,7 +5644,7 @@
     },
     {
       "vesselName": "OCEAN JEWEL",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "OCEAN JEWEL",
       "mmsi": "538012147",
       "imo": "1061582",
@@ -4048,7 +5684,7 @@
     },
     {
       "vesselName": "OCTONAUT",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "OGINO PARK",
@@ -4072,7 +5708,7 @@
     },
     {
       "vesselName": "OKINAWA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "OLIVIA",
@@ -4083,7 +5719,7 @@
       "callsign": "XPI4748",
       "aisDestination": null,
       "shipType": 36,
-      "identityReportedAt": "2026-12-18 22:16:35.907562066 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:16:35.02633049 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 56.16682,
       "longitude": 10.22197,
@@ -4156,22 +5792,22 @@
     },
     {
       "vesselName": "ORIONI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "ORIONI",
       "mmsi": "352004590",
-      "latitude": -32.62541,
-      "longitude": -60.74788,
-      "speed": 0,
-      "heading": 339,
-      "course": 50.3,
-      "reportedAt": "2026-12-18 22:12:37.640872644 +0000 UTC",
-      "receivedAt": "2026-12-18T22:12:40.622Z",
+      "latitude": -32.62498,
+      "longitude": -60.74802,
+      "speed": 0.6,
+      "heading": 326,
+      "course": 232.3,
+      "reportedAt": "2026-12-19 12:15:35.851315989 +0000 UTC",
+      "receivedAt": "2026-12-19T12:15:38.743Z",
       "source": "AISStream",
       "imo": "9486477",
       "callsign": "3E6873",
       "aisDestination": "RECALADA",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:12:37.410718102 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:12:38.595983739 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -4200,7 +5836,7 @@
     },
     {
       "vesselName": "OSLEEN",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "OSSA",
@@ -4210,8 +5846,8 @@
       "imo": null,
       "callsign": "OP2195",
       "aisDestination": null,
-      "shipType": 37,
-      "identityReportedAt": "2026-12-18 22:09:09.646553398 +0000 UTC",
+      "shipType": 0,
+      "identityReportedAt": "2026-12-19 12:20:12.573402404 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 51.23316,
       "longitude": 4.41503,
@@ -4244,7 +5880,7 @@
     },
     {
       "vesselName": "PANAMAX CHRISTINA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "PANASIATIC",
@@ -4260,7 +5896,7 @@
     },
     {
       "vesselName": "PARAGON",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "PARIS TRADER",
@@ -4271,7 +5907,7 @@
       "callsign": "3E2307",
       "aisDestination": "IEORK",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:09:42.139454824 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:09:40.605978035 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 51.83244,
       "longitude": -8.32633,
@@ -4311,7 +5947,7 @@
       "callsign": "PD8752",
       "aisDestination": null,
       "shipType": 37,
-      "identityReportedAt": "2026-12-18 22:15:23.318615695 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:09:26.812062396 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 52.7692,
       "longitude": 5.11808,
@@ -4324,7 +5960,7 @@
     },
     {
       "vesselName": "PETER S",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "PIRRIHIOS",
@@ -4348,11 +5984,11 @@
     },
     {
       "vesselName": "PMS SEAGULL",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "POLESIE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "POLLUX",
@@ -4363,7 +5999,7 @@
       "callsign": "OIOL",
       "aisDestination": "OULU",
       "shipType": 0,
-      "identityReportedAt": "2026-12-18 22:17:16.561913645 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:09:51.465718405 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 65.00523,
       "longitude": 25.4265,
@@ -4376,7 +6012,7 @@
     },
     {
       "vesselName": "PORT ALBERNI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "PORT ALBERNI",
       "mmsi": "477046800",
       "imo": "9335886",
@@ -4396,11 +6032,11 @@
     },
     {
       "vesselName": "PORT FUKUOKA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "PRABHU SAKHAWAT",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "PRELUDE",
@@ -4444,7 +6080,7 @@
     },
     {
       "vesselName": "PRINCE AMIN",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "PROTECTOR",
@@ -4454,8 +6090,8 @@
       "imo": null,
       "callsign": "WDJ5534",
       "aisDestination": null,
-      "shipType": 0,
-      "identityReportedAt": "2026-12-18 22:13:37.559852524 +0000 UTC",
+      "shipType": 54,
+      "identityReportedAt": "2026-12-19 12:21:10.964315937 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 45.56837,
       "longitude": -122.71715,
@@ -4522,7 +6158,7 @@
     },
     {
       "vesselName": "QUEEN RIVER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "R SKYWALKER",
@@ -4530,31 +6166,31 @@
     },
     {
       "vesselName": "RED AZALEA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "REVENGER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "REVENGE",
       "mmsi": "205571090",
       "imo": null,
       "callsign": "OT5710",
-      "aisDestination": "ROTTERDAM",
+      "aisDestination": "MERKSEM",
       "shipType": 79,
-      "identityReportedAt": "2026-12-18 12:50:32.608844043 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:20:41.319006884 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 51.23945,
-      "longitude": 4.42393,
-      "speed": 5.7,
-      "heading": 120,
-      "course": 115.4,
-      "reportedAt": "2026-12-18 22:15:00.755512477 +0000 UTC",
-      "receivedAt": "2026-12-18T22:15:03.847Z",
+      "latitude": 51.24075,
+      "longitude": 4.48101,
+      "speed": 0,
+      "heading": 83,
+      "course": 0,
+      "reportedAt": "2026-12-19 12:13:56.119336526 +0000 UTC",
+      "receivedAt": "2026-12-19T12:20:44.237Z",
       "source": "AISStream"
     },
     {
       "vesselName": "RG CERES",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "RHJ PROSPERITY",
@@ -4578,11 +6214,11 @@
     },
     {
       "vesselName": "RICHMOND PARK",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "RICHSING LILY",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "RISOLUTO",
@@ -4666,7 +6302,7 @@
     },
     {
       "vesselName": "ROYAL TOPAZ",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "ROYAL TOPAZ",
       "mmsi": "352006539",
       "latitude": -33.62971,
@@ -4681,7 +6317,7 @@
       "callsign": "3E7910",
       "aisDestination": "AR ROS",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:09:58.726618316 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:03:58.659866688 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -4712,7 +6348,7 @@
     },
     {
       "vesselName": "S NEPTUNE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SAEHAN NURIA",
@@ -4740,7 +6376,7 @@
     },
     {
       "vesselName": "SANDPIPER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SANN TRO",
@@ -4764,7 +6400,7 @@
     },
     {
       "vesselName": "SANTA VENERA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "SANTA VENERA",
       "mmsi": "256654000",
       "imo": "9977971",
@@ -4784,31 +6420,31 @@
     },
     {
       "vesselName": "SAPHIRA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "SAPHIR",
       "mmsi": "244051279",
       "imo": null,
       "callsign": "PC4728",
       "aisDestination": null,
-      "shipType": 37,
-      "identityReportedAt": "2026-12-18 22:13:26.750614943 +0000 UTC",
+      "shipType": 0,
+      "identityReportedAt": "2026-12-19 12:18:29.267203713 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": 51.90098,
-      "longitude": 4.4,
+      "latitude": 51.90096,
+      "longitude": 4.40001,
       "speed": 0,
       "heading": 360,
       "course": 360,
-      "reportedAt": "2026-12-18 22:10:15.694835556 +0000 UTC",
-      "receivedAt": "2026-12-18T22:13:29.569Z",
+      "reportedAt": "2026-12-19 12:07:14.646784424 +0000 UTC",
+      "receivedAt": "2026-12-19T12:18:32.270Z",
       "source": "AISStream"
     },
     {
       "vesselName": "SARUS CRANE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SC DIAMOND",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "SC DIAMOND",
       "mmsi": "477212300",
       "latitude": -32.58175,
@@ -4828,7 +6464,7 @@
     },
     {
       "vesselName": "SCARLET ROSELLA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SCARLET STORK",
@@ -4922,8 +6558,8 @@
       "imo": null,
       "callsign": "SEA EAG",
       "aisDestination": null,
-      "shipType": 37,
-      "identityReportedAt": "2026-12-18 22:15:33.791174416 +0000 UTC",
+      "shipType": 0,
+      "identityReportedAt": "2026-12-19 12:02:36.739070298 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": -32.71885,
       "longitude": 152.14503,
@@ -4963,7 +6599,7 @@
       "callsign": "9HA3272",
       "aisDestination": "FRLEH FOR ORDERS",
       "shipType": 84,
-      "identityReportedAt": "2026-12-18 22:12:35.401994379 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:17:13.416299171 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 49.5703,
       "longitude": -0.12364,
@@ -4976,11 +6612,11 @@
     },
     {
       "vesselName": "SEAJOURNEY",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SENTOSA 66",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SHAKESPEARE BAY",
@@ -5004,11 +6640,11 @@
     },
     {
       "vesselName": "SHU GUANG",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SHUN FU FA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SIBI",
@@ -5056,7 +6692,7 @@
     },
     {
       "vesselName": "SM SANTOS",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SOTKA",
@@ -5064,7 +6700,7 @@
     },
     {
       "vesselName": "SOUNION",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SOUTH SPIRIT",
@@ -5088,7 +6724,7 @@
     },
     {
       "vesselName": "SPAR INDUS",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "SPAR INDUS",
       "mmsi": "258775000",
       "latitude": -26.20065,
@@ -5122,7 +6758,7 @@
     },
     {
       "vesselName": "SPAR POLLUX",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "SPAR POLLUX",
       "mmsi": "257474670",
       "latitude": -23.81075,
@@ -5142,24 +6778,24 @@
     },
     {
       "vesselName": "SPL ATACAMA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SPL TARAPACA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SSI AURORA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "SSI AURORA",
       "mmsi": "538010506",
-      "latitude": -23.96019,
-      "longitude": -46.30456,
+      "latitude": -23.9602,
+      "longitude": -46.30459,
       "speed": 0,
       "heading": 142,
       "course": 120.1,
-      "reportedAt": "2026-12-18 22:07:39.801007813 +0000 UTC",
-      "receivedAt": "2026-12-18T22:08:24.990Z",
+      "reportedAt": "2026-12-19 12:10:42.980585455 +0000 UTC",
+      "receivedAt": "2026-12-19T12:10:46.157Z",
       "source": "AISStream",
       "imo": "9960239",
       "callsign": "V7A6143",
@@ -5170,7 +6806,7 @@
     },
     {
       "vesselName": "ST. OLGA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "STABILITY",
@@ -5194,7 +6830,7 @@
     },
     {
       "vesselName": "STAITHES",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "STAR ASTRID",
@@ -5218,7 +6854,7 @@
     },
     {
       "vesselName": "STAR DIAMOND",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "STAR DIAMOND",
       "mmsi": "311001037",
       "latitude": -33.61493,
@@ -5233,12 +6869,12 @@
       "callsign": "C6EY6",
       "aisDestination": "AR SLO",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:16:01.626069335 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:16:24.211773334 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
       "vesselName": "STAR ELIZABETH",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "STAR EVELINA",
@@ -5262,7 +6898,7 @@
     },
     {
       "vesselName": "STAR SAPPHIRE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "STAR VIRGINIA",
@@ -5290,22 +6926,22 @@
     },
     {
       "vesselName": "STELLAR TRADER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "STELLAR TRADER",
       "mmsi": "636021348",
-      "latitude": -23.9682,
-      "longitude": -46.2983,
+      "latitude": -23.96816,
+      "longitude": -46.29824,
       "speed": 0,
       "heading": 323,
       "course": 247.7,
-      "reportedAt": "2026-12-18 22:13:56.03726416 +0000 UTC",
-      "receivedAt": "2026-12-18T22:13:59.335Z",
+      "reportedAt": "2026-12-19 12:14:01.799244682 +0000 UTC",
+      "receivedAt": "2026-12-19T12:14:04.705Z",
       "source": "AISStream",
       "imo": "9628817",
       "callsign": "A8ZN6",
       "aisDestination": "BR SNS",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 12:46:35.734912471 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:04:38.001358131 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -5330,7 +6966,7 @@
     },
     {
       "vesselName": "SUMMER LADY",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "SUPER NOVA",
@@ -5360,8 +6996,8 @@
       "imo": null,
       "callsign": null,
       "aisDestination": null,
-      "shipType": 0,
-      "identityReportedAt": "2026-12-18 22:05:42.752477274 +0000 UTC",
+      "shipType": 37,
+      "identityReportedAt": "2026-12-19 12:17:43.527762202 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 47.64854,
       "longitude": -122.32627,
@@ -5394,7 +7030,7 @@
     },
     {
       "vesselName": "SYMI",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "SYMI",
       "mmsi": "636021197",
       "imo": "9669407",
@@ -5403,27 +7039,27 @@
       "shipType": 70,
       "identityReportedAt": "2026-12-18 12:44:16.612030654 +0000 UTC",
       "identitySource": "AISStream static data",
-      "latitude": -32.63055,
-      "longitude": -60.74613,
-      "speed": 0.2,
-      "heading": 346,
-      "course": 193.2,
-      "reportedAt": "2026-12-18 12:56:54.388738603 +0000 UTC",
-      "receivedAt": "2026-12-18T12:56:57.405Z",
+      "latitude": -32.63059,
+      "longitude": -60.74611,
+      "speed": 0,
+      "heading": 345,
+      "course": 80.9,
+      "reportedAt": "2026-12-19 12:11:54.41092972 +0000 UTC",
+      "receivedAt": "2026-12-19T12:11:57.256Z",
       "source": "AISStream"
     },
     {
       "vesselName": "TCLC QUANZHOU",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "TCLC QUANZHOU",
       "mmsi": "477035500",
-      "latitude": -33.01426,
-      "longitude": -60.59584,
-      "speed": 2,
-      "heading": 319,
-      "course": 200.3,
-      "reportedAt": "2026-12-18 22:08:05.453513589 +0000 UTC",
-      "receivedAt": "2026-12-18T22:08:08.291Z",
+      "latitude": -32.9803,
+      "longitude": -60.61718,
+      "speed": 0,
+      "heading": 358,
+      "course": 190.6,
+      "reportedAt": "2026-12-19 12:12:44.686658339 +0000 UTC",
+      "receivedAt": "2026-12-19T12:12:47.506Z",
       "source": "AISStream",
       "imo": "9780615",
       "callsign": "VRQS8",
@@ -5469,7 +7105,7 @@
       "callsign": "V7A5971",
       "aisDestination": "NL AMS",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:13:29.990685848 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:13:29.530922849 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -5534,15 +7170,15 @@
     },
     {
       "vesselName": "TIDE JUPITER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "TIVOLI PARK",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "TOINY",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "TOKYO SPIRIT",
@@ -5566,7 +7202,7 @@
     },
     {
       "vesselName": "TOMRIS",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "TOURLIANI",
@@ -5670,11 +7306,11 @@
     },
     {
       "vesselName": "ULUSOY 17",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "UM KANDA",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "UMA NAREE",
@@ -5738,7 +7374,7 @@
     },
     {
       "vesselName": "V ISALOS",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "V ISALOS",
       "mmsi": "538007973",
       "latitude": -23.81093,
@@ -5758,22 +7394,22 @@
     },
     {
       "vesselName": "VALIANT TOPAZ",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "VALIANT TOPAZ",
       "mmsi": "563210700",
-      "latitude": -32.71315,
-      "longitude": -60.72525,
+      "latitude": -32.71316,
+      "longitude": -60.72528,
       "speed": 0,
       "heading": 9,
       "course": 348.4,
-      "reportedAt": "2026-12-18 22:10:40.120096285 +0000 UTC",
-      "receivedAt": "2026-12-18T22:16:05.866Z",
+      "reportedAt": "2026-12-19 12:16:41.830078879 +0000 UTC",
+      "receivedAt": "2026-12-19T12:16:44.555Z",
       "source": "AISStream",
       "imo": "9969728",
       "callsign": "9V8997",
       "aisDestination": "AR SLO",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:16:02.985535371 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:10:03.511435745 +0000 UTC",
       "identitySource": "AISStream static data"
     },
     {
@@ -5838,7 +7474,7 @@
     },
     {
       "vesselName": "VILLA DESTE",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "VITAKOSMOS",
@@ -5882,16 +7518,16 @@
     },
     {
       "vesselName": "VSG PIONEER",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "VSG PIONEER",
       "mmsi": "311002172",
-      "latitude": -23.88089,
-      "longitude": -46.37431,
+      "latitude": -23.88088,
+      "longitude": -46.37432,
       "speed": 0,
-      "heading": 357,
+      "heading": 356,
       "course": 356,
-      "reportedAt": "2026-12-18 22:15:37.663869025 +0000 UTC",
-      "receivedAt": "2026-12-18T22:15:40.912Z",
+      "reportedAt": "2026-12-19 12:03:24.704265122 +0000 UTC",
+      "receivedAt": "2026-12-19T12:03:27.640Z",
       "source": "AISStream",
       "imo": "9332212",
       "callsign": "C6KU9",
@@ -5933,7 +7569,7 @@
       "callsign": "SF6352",
       "aisDestination": null,
       "shipType": 37,
-      "identityReportedAt": "2026-12-18 22:12:25.62846999 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:12:25.241814293 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": 57.70584,
       "longitude": 11.65818,
@@ -5966,7 +7602,7 @@
     },
     {
       "vesselName": "XIN HAI TONG 810",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "XIN HAI TONG 812",
@@ -5990,7 +7626,7 @@
     },
     {
       "vesselName": "YANGON",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z"
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z"
     },
     {
       "vesselName": "YANGZE 16",
@@ -6014,7 +7650,7 @@
     },
     {
       "vesselName": "YANGZE 17",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "YANGZE 17",
       "mmsi": "636020110",
       "latitude": -32.77563,
@@ -6022,8 +7658,8 @@
       "speed": 0,
       "heading": 345,
       "course": 334.6,
-      "reportedAt": "2026-12-18 22:16:00.890179186 +0000 UTC",
-      "receivedAt": "2026-12-18T22:16:04.270Z",
+      "reportedAt": "2026-12-19 12:03:56.648959371 +0000 UTC",
+      "receivedAt": "2026-12-19T12:03:59.341Z",
       "source": "AISStream"
     },
     {
@@ -6048,28 +7684,28 @@
     },
     {
       "vesselName": "YUAN HAI QING HAN",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "YUAN HAI QING HAN",
       "mmsi": "412271000",
-      "latitude": -32.6043,
-      "longitude": -60.76191,
-      "speed": 0,
-      "heading": 332,
-      "course": 308.4,
-      "reportedAt": "2026-12-18 22:11:45.582990261 +0000 UTC",
-      "receivedAt": "2026-12-18T22:11:48.933Z",
+      "latitude": -32.60521,
+      "longitude": -60.76008,
+      "speed": 2.7,
+      "heading": 67,
+      "course": 148.7,
+      "reportedAt": "2026-12-19 12:11:42.686376426 +0000 UTC",
+      "receivedAt": "2026-12-19T12:11:45.541Z",
       "source": "AISStream"
     },
     {
       "vesselName": "ZY YULONG",
-      "lastLineupSeenAt": "2026-12-18T21:57:46.526Z",
+      "lastLineupSeenAt": "2026-12-19T12:01:14.606Z",
       "aisName": "ZY YULONG",
       "mmsi": "636024349",
       "imo": "1049807",
       "callsign": "5LSD9",
       "aisDestination": "GHTKD>ARSLO",
       "shipType": 70,
-      "identityReportedAt": "2026-12-18 22:05:58.897161705 +0000 UTC",
+      "identityReportedAt": "2026-12-19 12:05:58.710029462 +0000 UTC",
       "identitySource": "AISStream static data",
       "latitude": -32.79826,
       "longitude": -60.70057,
